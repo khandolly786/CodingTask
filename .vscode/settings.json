@@ -1,0 +1,7 @@
+{
+    "python.testing.pytestArgs": [
+        "Task_1_1_Collections"
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestEnabled": true
+}
